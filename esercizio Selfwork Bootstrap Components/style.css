@@ -1,0 +1,35 @@
+.bg-custom{
+    background-color: rgb(53, 157, 188);
+}
+
+.logo{
+    width: 50px;
+}
+
+.titolo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+}
+
+.card-body{
+    background-color:rgb(0, 0, 0);
+    color: white;
+}
+
+.card{
+    transition: o.4s;
+}
+
+
+.img-carousel{
+    height: 300px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #222;
+    margin: 60px 0;
+}
